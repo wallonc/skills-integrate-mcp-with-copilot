@@ -14,11 +14,36 @@
 
     <main>
       <section id="activities-container">
-        <h3>Available Activities</h3>
-        <div id="activities-list">
-          <!-- Activities will be loaded here -->
-          <p>Loading activities...</p>
-        </div>
+          <h3>Available Activities</h3>
+          <div id="activity-filters" style="display: flex; flex-direction: column; gap: 0.5em; max-width: 400px; margin-bottom: 1em;">
+            <div style="display: flex; flex-direction: row; align-items: center; gap: 0.5em;">
+              <label for="filter-search">Search:</label>
+              <input type="text" id="filter-search" placeholder="Search activities..." style="flex: 1;" />
+            </div>
+            <div style="display: flex; flex-direction: row; align-items: center; gap: 1em; margin-top: 0.5em;">
+              <div>
+                <label for="filter-category">Category:</label>
+                <select id="filter-category">
+                  <option value="">All</option>
+                  <option value="Academic">Academic</option>
+                  <option value="Sports">Sports</option>
+                  <option value="Arts">Arts</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div>
+                <label for="filter-sort">Sort by:</label>
+                <select id="filter-sort">
+                  <option value="name">Name</option>
+                  <option value="spots">Spots Left</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div id="activities-list">
+            <!-- Activities will be loaded here -->
+            <p>Loading activities...</p>
+          </div>
       </section>
 
       <section id="signup-container">
